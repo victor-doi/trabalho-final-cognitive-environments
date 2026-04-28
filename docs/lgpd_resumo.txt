@@ -1,0 +1,244 @@
+LEI GERAL DE PROTECAO DE DADOS PESSOAIS (LGPD)
+Lei n. 13.709, de 14 de agosto de 2018
+
+Dispoe sobre a protecao de dados pessoais e altera a Lei n. 12.965, de 23 de
+abril de 2014 (Marco Civil da Internet).
+
+=============================================================================
+CAPITULO I - DISPOSICOES PRELIMINARES
+=============================================================================
+
+Art. 1. Esta Lei dispoe sobre o tratamento de dados pessoais, inclusive nos
+meios digitais, por pessoa natural ou por pessoa juridica de direito publico
+ou privado, com o objetivo de proteger os direitos fundamentais de liberdade
+e de privacidade e o livre desenvolvimento da personalidade da pessoa natural.
+
+Art. 2. A disciplina da protecao de dados pessoais tem como fundamentos:
+I - o respeito a privacidade;
+II - a autodeterminacao informativa;
+III - a liberdade de expressao, de informacao, de comunicacao e de opiniao;
+IV - a inviolabilidade da intimidade, da honra e da imagem;
+V - o desenvolvimento economico e tecnologico e a inovacao;
+VI - a livre iniciativa, a livre concorrencia e a defesa do consumidor;
+VII - os direitos humanos, o livre desenvolvimento da personalidade, a dignidade
+e o exercicio da cidadania pelas pessoas naturais.
+
+Art. 3. Esta Lei aplica-se a qualquer operacao de tratamento realizada por pessoa
+natural ou por pessoa juridica de direito publico ou privado, independentemente
+do meio, do pais de sua sede ou do pais onde estejam localizados os dados, desde
+que:
+I - a operacao de tratamento seja realizada no territorio nacional;
+II - a atividade de tratamento tenha por objetivo a oferta ou o fornecimento de
+bens ou servicos ou o tratamento de dados de individuos localizados no territorio
+nacional;
+III - os dados pessoais objeto do tratamento tenham sido coletados no territorio
+nacional.
+
+=============================================================================
+CAPITULO II - DO TRATAMENTO DE DADOS PESSOAIS
+=============================================================================
+
+SECAO I - DOS REQUISITOS PARA O TRATAMENTO DE DADOS PESSOAIS
+
+Art. 7. O tratamento de dados pessoais somente podera ser realizado nas seguintes
+hipoteses:
+I - mediante o fornecimento de consentimento pelo titular;
+II - para o cumprimento de obrigacao legal ou regulatoria pelo controlador;
+III - pela administracao publica, para o tratamento e uso compartilhado de dados
+necessarios a execucao de politicas publicas;
+IV - para a realizacao de estudos por orgao de pesquisa, garantida, sempre que
+possivel, a anonimizacao dos dados pessoais;
+V - quando necessario para a execucao de contrato ou de procedimentos preliminares
+relacionados a contrato do qual seja parte o titular;
+VI - para o exercicio regular de direitos em processo judicial, administrativo
+ou arbitral;
+VII - para a protecao da vida ou da incolumidade fisica do titular ou de terceiro;
+VIII - para a tutela da saude, exclusivamente, em procedimento realizado por
+profissionais de saude, servicos de saude ou autoridade sanitaria;
+IX - quando necessario para atender aos interesses legitimos do controlador ou
+de terceiro, exceto no caso de prevalecerem direitos e liberdades fundamentais
+do titular que exijam a protecao dos dados pessoais.
+
+Art. 8. O consentimento previsto no inciso I do art. 7 desta Lei devera ser
+fornecido por escrito ou por outro meio que demonstre a manifestacao de vontade
+do titular.
+§ 1. Caso o consentimento seja fornecido por escrito, esse devera constar de
+clausula destacada das demais clausulas contratuais.
+§ 2. Cabe ao controlador o onus da prova de que o consentimento foi obtido em
+conformidade com o disposto nesta Lei.
+§ 3. E vedado o tratamento de dados pessoais mediante vicio de consentimento.
+§ 4. O consentimento devera referir-se a finalidades determinadas, e as
+autorizacoes genericas para o tratamento de dados pessoais serao nulas.
+§ 5. O consentimento pode ser revogado a qualquer momento mediante manifestacao
+expressa do titular, por procedimento gratuito e facilitado.
+
+=============================================================================
+CAPITULO III - DO TRATAMENTO DE DADOS PESSOAIS SENSIVEIS
+=============================================================================
+
+Art. 11. O tratamento de dados pessoais sensiveis somente podera ocorrer nas
+seguintes hipoteses:
+I - quando o titular ou seu responsavel legal consentir, de forma especifica e
+destacada, para finalidades especificas;
+II - sem fornecimento de consentimento do titular, nas hipoteses em que for
+indispensavel para:
+a) cumprimento de obrigacao legal ou regulatoria pelo controlador;
+b) tratamento compartilhado de dados necessarios a execucao, pela administracao
+publica, de politicas publicas;
+c) realizacao de estudos por orgao de pesquisa, garantida, sempre que possivel,
+a anonimizacao dos dados pessoais sensiveis;
+d) exercicio regular de direitos, inclusive em contrato e em processo judicial,
+administrativo e arbitral;
+e) protecao da vida ou da incolumidade fisica do titular ou de terceiro;
+f) tutela da saude, em procedimento realizado por profissionais da area da saude
+ou por entidades sanitarias;
+g) garantia da prevencao a fraude e a seguranca do titular, nos processos de
+identificacao e autenticacao de cadastro em sistemas eletronicos.
+
+Art. 12. Os dados anonimizados nao serao considerados dados pessoais para os fins
+desta Lei, salvo quando o processo de anonimizacao ao qual foram submetidos for
+revertido, utilizando exclusivamente meios proprios, ou quando, com esforcos
+razoaveis, puder ser revertido.
+§ 1. A determinacao do que seja razoavel devera levar em consideracao fatores
+objetivos, tais como custo e tempo necessarios para reverter o processo de
+anonimizacao, de acordo com as tecnologias disponiveis, e a utilizacao exclusiva
+de meios proprios.
+
+=============================================================================
+CAPITULO IV - DOS DIREITOS DO TITULAR
+=============================================================================
+
+Art. 17. Toda pessoa natural tem assegurada a titularidade de seus dados pessoais
+e garantidos os direitos fundamentais de liberdade, de intimidade e de
+privacidade, nos termos desta Lei.
+
+Art. 18. O titular dos dados pessoais tem direito a obter do controlador, em
+relacao aos dados do titular por ele tratados, a qualquer momento e mediante
+requisicao:
+I - confirmacao da existencia de tratamento;
+II - acesso aos dados;
+III - correcao de dados incompletos, inexatos ou desatualizados;
+IV - anonimizacao, bloqueio ou eliminacao de dados desnecessarios, excessivos
+ou tratados em desconformidade com o disposto nesta Lei;
+V - portabilidade dos dados a outro fornecedor de servico ou produto, mediante
+requisicao expressa, de acordo com a regulamentacao da autoridade nacional,
+observados os segredos comercial e industrial;
+VI - eliminacao dos dados pessoais tratados com o consentimento do titular;
+VII - informacao das entidades publicas e privadas com as quais o controlador
+realizou uso compartilhado de dados;
+VIII - informacao sobre a possibilidade de nao fornecer consentimento e sobre
+as consequencias da negativa;
+IX - revogacao do consentimento, nos termos do § 5 do art. 8 desta Lei.
+§ 1. O titular dos dados pessoais tem o direito de peticionar em relacao aos
+seus dados contra o controlador perante a autoridade nacional.
+
+Art. 20. O titular dos dados tem direito a solicitar a revisao de decisoes tomadas
+unicamente com base em tratamento automatizado de dados pessoais que afetem seus
+interesses, incluidas as decisoes destinadas a definir o seu perfil pessoal,
+profissional, de consumo e de credito ou os aspectos de sua personalidade.
+
+=============================================================================
+CAPITULO VII - DA SEGURANCA E DAS BOAS PRATICAS
+=============================================================================
+
+Art. 46. Os agentes de tratamento devem adotar medidas de seguranca, tecnicas
+e administrativas aptas a proteger os dados pessoais de acessos nao autorizados
+e de situacoes acidentais ou ilicitas de destruicao, perda, alteracao,
+comunicacao ou qualquer forma de tratamento inadequado ou ilicito.
+§ 1. A autoridade nacional podera dispor sobre padroes tecnicos minimos para
+tornar aplicavel o disposto no caput deste artigo, considerados a natureza das
+informacoes tratadas, as caracteristicas especificas do tratamento e o estado
+atual da tecnologia.
+§ 2. As medidas de que trata o caput deste artigo deverao ser observadas desde
+a fase de concepcao do produto ou do servico ate a sua execucao.
+
+Art. 48. O controlador devera comunicar a autoridade nacional e ao titular a
+ocorrencia de incidente de seguranca que possa acarretar risco ou dano relevante
+aos titulares.
+§ 1. A comunicacao sera feita em prazo razoavel, conforme definido pela autoridade
+nacional, e devera mencionar, no minimo:
+I - a descricao da natureza dos dados pessoais afetados;
+II - as informacoes sobre os titulares envolvidos;
+III - a indicacao das medidas tecnicas e de seguranca utilizadas para a protecao
+dos dados, observados os segredos comercial e industrial;
+IV - os riscos relacionados ao incidente;
+V - os motivos da demora, no caso de a comunicacao nao ter sido imediata;
+VI - as medidas que foram ou que serao adotadas para reverter ou mitigar os
+efeitos do prejuizo.
+
+=============================================================================
+CAPITULO VIII - DA FISCALIZACAO
+=============================================================================
+
+Art. 52. Os agentes de tratamento de dados, em razao das infracoes cometidas
+as normas previstas nesta Lei, ficam sujeitos as seguintes sancoes
+administrativas aplicaveis pela autoridade nacional:
+I - advertencia, com indicacao de prazo para adocao de medidas corretivas;
+II - multa simples, de ate 2% (dois por cento) do faturamento da pessoa juridica
+de direito privado, grupo ou conglomerado no Brasil no seu ultimo exercicio,
+excluidos os tributos, limitada, no total, a R$ 50.000.000,00 (cinquenta
+milhoes de reais) por infracao;
+III - multa diaria, observado o limite total a que se refere o inciso II;
+IV - publicizacao da infracao apos devidamente apurada e confirmada a sua
+ocorrencia;
+V - bloqueio dos dados pessoais a que se refere a infracao ate a sua
+regularizacao;
+VI - eliminacao dos dados pessoais a que se refere a infracao;
+X - suspensao parcial do funcionamento do banco de dados a que se refere a
+infracao pelo periodo maximo de 6 (seis) meses, prorrogavel por igual periodo,
+ate a regularizacao da atividade de tratamento pelo controlador;
+XI - suspensao do exercicio da atividade de tratamento dos dados pessoais a
+que se refere a infracao pelo periodo maximo de 6 (seis) meses, prorrogavel
+por igual periodo;
+XII - proibicao parcial ou total do exercicio de atividades relacionadas a
+tratamento de dados.
+
+=============================================================================
+CAPITULO IX - DA AUTORIDADE NACIONAL DE PROTECAO DE DADOS (ANPD)
+=============================================================================
+
+Art. 55-A. Fica criada, sem aumento de despesa, a Autoridade Nacional de
+Protecao de Dados (ANPD), orgao da administracao publica federal, integrante
+da Presidencia da Republica.
+
+Art. 55-J. Compete a ANPD:
+I - zelar pela protecao dos dados pessoais, nos termos da legislacao;
+II - zelar pela observancia dos segredos comercial e industrial, observada a
+protecao de dados pessoais e do sigilo das informacoes quando protegido por
+lei ou quando a quebra do sigilo violar os fundamentos do art. 2 desta Lei;
+III - elaborar diretrizes para a Politica Nacional de Protecao de Dados Pessoais
+e da Privacidade;
+IV - fiscalizar e aplicar sancoes em caso de tratamento de dados realizado em
+descumprimento a legislacao, mediante processo administrativo que assegure o
+contraditorio, a ampla defesa e o direito de recurso;
+V - apreciar peticoes de titular contra controlador apos comprovada pelo titular
+a apresentacao de reclamacao ao controlador nao solucionada no prazo estabelecido
+em regulamentacao;
+VI - promover na populacao o conhecimento das normas e das politicas publicas
+sobre protecao de dados pessoais e das medidas de seguranca;
+VII - promover e elaborar estudos sobre as praticas nacionais e internacionais
+de protecao de dados pessoais e privacidade;
+VIII - estimular a adocao de padroes para servicos e produtos que facilitem o
+exercicio de controle dos titulares sobre seus dados pessoais, os quais deverao
+levar em consideracao as especificidades das atividades e o porte dos
+controladores.
+
+=============================================================================
+CAPITULO X - DISPOSICOES FINAIS E TRANSITOIAS
+=============================================================================
+
+Art. 64. Os direitos e as garantias previstos nesta Lei nao excluem outros
+previstos no ordenamento juridico ou nos tratados internacionais em que o Brasil
+seja parte, que se refiram a dados pessoais, em especial o direito a indenizacao,
+nos termos do art. 42 desta Lei.
+
+Art. 65. Esta Lei entra em vigor:
+I - dia 28 de dezembro de 2018, quanto aos arts. 55-A, 55-B, 55-C, 55-D, 55-E,
+55-F, 55-G, 55-H, 55-I, 55-J, 55-K, 55-L, 58-A e 58-B;
+II - 24 (vinte e quatro) meses apos a data de sua publicacao oficial, quanto
+aos demais artigos.
+
+--- FIM DO DOCUMENTO ---
+
+FONTE: Lei n. 13.709/2018 (LGPD) — Presidencia da Republica
+Versao de referencia para fins de demonstracao tecnica do sistema RAG.
